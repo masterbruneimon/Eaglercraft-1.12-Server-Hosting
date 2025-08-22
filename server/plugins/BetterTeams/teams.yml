@@ -1,0 +1,23 @@
+# This file should not need modification by the user
+storageType: YAML
+teamNameLookup:
+- iiib:e3a533aa-e7ab-4e17-8175-f804fcc3fcce
+- iiia:6be47517-39cd-47ff-939c-1ab8c947937a
+playerLookup:
+- 36f22a19-c733-388f-9c02-d94443ab649b:6be47517-39cd-47ff-939c-1ab8c947937a
+- 5b785779-bee7-32fa-a6c5-55fc19605da0:6be47517-39cd-47ff-939c-1ab8c947937a
+- 77e62213-1dc2-33c2-be2d-2d203ec4011b:6be47517-39cd-47ff-939c-1ab8c947937a
+- 295b079e-4d8b-398a-863b-5861f0e87d3c:e3a533aa-e7ab-4e17-8175-f804fcc3fcce
+- 4b17f15f-7199-3a54-8dc1-51645f3a1331:e3a533aa-e7ab-4e17-8175-f804fcc3fcce
+- 6f55f45f-22c0-3c71-8f6e-1cc7cc1d5924:e3a533aa-e7ab-4e17-8175-f804fcc3fcce
+- fddb2111-8016-3de5-95a6-f7cae751e64a:6be47517-39cd-47ff-939c-1ab8c947937a
+- 6e1c632a-5e15-3778-bc26-b4fe73708ae4:e3a533aa-e7ab-4e17-8175-f804fcc3fcce
+- 62c487cb-5562-37df-93a0-77d9bd3d2f8c:e3a533aa-e7ab-4e17-8175-f804fcc3fcce
+- d14f4d76-fc1d-3ae3-9e60-7b4170228978:e3a533aa-e7ab-4e17-8175-f804fcc3fcce
+- f74f0173-ce18-3642-b439-f254b863ab15:e3a533aa-e7ab-4e17-8175-f804fcc3fcce
+- 9a99c11f-d16c-3e11-95ea-7a5d3c7c242e:e3a533aa-e7ab-4e17-8175-f804fcc3fcce
+- c4086a67-5c64-359b-8ad3-85aaf1c9679e:e3a533aa-e7ab-4e17-8175-f804fcc3fcce
+- 5fc75750-f1df-3893-a6fc-e5eae24e8e5d:6be47517-39cd-47ff-939c-1ab8c947937a
+- 9b8b7992-e6c0-3c43-b378-7ca08b157fe9:e3a533aa-e7ab-4e17-8175-f804fcc3fcce
+chestClaims: []
+holos: []
