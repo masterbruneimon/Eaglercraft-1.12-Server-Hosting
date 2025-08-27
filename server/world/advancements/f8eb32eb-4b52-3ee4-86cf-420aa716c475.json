@@ -77,6 +77,12 @@
     },
     "done": true
   },
+  "minecraft:nether/root": {
+    "criteria": {
+      "entered_nether": "2025-08-26 12:58:16 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/yellow_concrete_powder": {
     "criteria": {
       "has_gravel": "2025-08-22 14:54:01 +0000"
@@ -86,6 +92,12 @@
   "minecraft:recipes/building_blocks/brown_wool": {
     "criteria": {
       "has_white_wool": "2025-08-22 14:44:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/leather_helmet": {
+    "criteria": {
+      "has_leather": "2025-08-26 16:47:19 +0000"
     },
     "done": true
   },
@@ -278,6 +290,9 @@
   "minecraft:husbandry/balanced_diet": {
     "criteria": {
       "cooked_mutton": "2025-08-22 14:49:26 +0000",
+      "beef": "2025-08-26 16:47:25 +0000",
+      "apple": "2025-08-26 15:15:01 +0000",
+      "mutton": "2025-08-26 16:48:45 +0000",
       "cooked_chicken": "2025-08-22 14:45:18 +0000"
     },
     "done": false
@@ -420,6 +435,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/combat/leather_leggings": {
+    "criteria": {
+      "has_leather": "2025-08-26 16:47:19 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/combat/iron_helmet": {
     "criteria": {
       "has_iron_ingot": "2025-08-22 15:49:55 +0000"
@@ -441,6 +462,12 @@
   "minecraft:recipes/building_blocks/red_concrete_powder": {
     "criteria": {
       "has_gravel": "2025-08-22 14:54:01 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/leather_chestplate": {
+    "criteria": {
+      "has_leather": "2025-08-26 16:47:19 +0000"
     },
     "done": true
   },
@@ -515,10 +542,12 @@
   "minecraft:adventure/adventuring_time": {
     "criteria": {
       "forest": "2025-08-22 14:56:59 +0000",
+      "swampland": "2025-08-26 18:44:24 +0000",
       "extreme_hills_with_trees": "2025-08-22 14:36:50 +0000",
       "forest_hills": "2025-08-22 00:00:32 +0000",
       "plains": "2025-08-21 23:59:53 +0000",
       "taiga": "2025-08-22 14:47:54 +0000",
+      "extreme_hills": "2025-08-26 15:11:37 +0000",
       "river": "2025-08-22 14:47:50 +0000"
     },
     "done": false
@@ -643,6 +672,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/combat/leather_boots": {
+    "criteria": {
+      "has_leather": "2025-08-26 16:47:19 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/transportation/jungle_boat": {
     "criteria": {
       "entered_water": "2025-08-22 14:47:30 +0000"
@@ -664,6 +699,12 @@
   "minecraft:recipes/building_blocks/white_concrete_powder": {
     "criteria": {
       "has_gravel": "2025-08-22 14:54:01 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/item_frame": {
+    "criteria": {
+      "has_leather": "2025-08-26 16:47:19 +0000"
     },
     "done": true
   },
@@ -702,6 +743,12 @@
       "skeleton": "2025-08-22 15:54:10 +0000"
     },
     "done": false
+  },
+  "minecraft:story/enter_the_nether": {
+    "criteria": {
+      "entered_nether": "2025-08-26 12:58:16 +0000"
+    },
+    "done": true
   },
   "minecraft:recipes/decorations/brown_bed_from_white_bed": {
     "criteria": {

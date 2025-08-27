@@ -142,7 +142,7 @@ maxTitleLength: 10
 # - If you change this feature, you will need to restart the server for the value to update (does not work with /teama realod)
 # 
 # Possible values: [true, false]
-disableCombat: true
+disableCombat: false
 
 # This will by extension of disable combat also stop players from applying negative potion effects to members of their team
 # - If disableCombat is set to false (above) potion effects will never be disabled
@@ -339,7 +339,7 @@ levels:
     # - Keep this value reasonable, as Java cannot cope with larger numbers (over 2 billion), so if you want the team to be limitless, set the value to -1 instead of something large
     #
     # Possible values: [-1, any positive whole number]
-    teamLimit: 10
+    teamLimit: -1
     # This is used to determine the maximum number of chests that a team can claim
     # - If this is set to 0 teams will not be allowed any claims (though it is recommended you do that through permissions instead of the config option)
     # - If this is set to -1 there will be no limit on the number of chests
